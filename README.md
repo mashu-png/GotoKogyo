@@ -1,0 +1,2 @@
+# GotoKogyo
+This GotoKogyoPages TestPase
